@@ -1,0 +1,25 @@
+{
+  "name": "versinos",
+  "version": "1.0.0",
+  "description": "",
+  "main": "sw.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kauansantos6763-a11y/versinos.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/kauansantos6763-a11y/versinos/issues"
+  },
+  "homepage": "https://github.com/kauansantos6763-a11y/versinos#readme",
+  "dependencies": {
+    "@capacitor/cli": "^9.1.0",
+    "@capacitor/core": "^9.1.0"
+  }
+}
